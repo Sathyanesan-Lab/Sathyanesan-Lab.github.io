@@ -93,5 +93,6 @@ title: "Lab Members"
 <section id="Group-Photo">
   <div class="splash-image">
     <img src="lab-group-photo.jpeg" alt="Sathyanesan Lab group photo" style="max-width:100%; height:auto;" />
+    <p style="text-align:center; font-style:italic;">UD BIO Crockpot Cookoff 2026</p>
   </div>
 </section>

@@ -10,7 +10,9 @@
 }
 
 .splash-image {
-  flex: 0 0 auto;
+  flex: 1 1 auto;
+  max-width: 100%;
+  text-align: center;
 }
 
 .splash-image img {

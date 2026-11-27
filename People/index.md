@@ -90,3 +90,8 @@ title: "Lab Members"
     </div>
   </div>
 </section>
+<section id="Group-Photo">
+  <div class="splash-image">
+    <img src="lab-group-photo.jpeg" alt="Sathyanesan Lab group photo" style="max-width:100%; height:auto;" />
+  </div>
+</section>

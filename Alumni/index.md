@@ -24,7 +24,16 @@ title: "Lab Alumni"
     <div class="splash-block">
       <h2>Henry Salisbury</h2>
       <h3>Former Undergraduate</h3>
-      <p>Henry is now an M.S. student in Physiology & Neuroscience at Wright State University.</p>
+      <p>Henry completed an Honors thesis in the lab. He is now an M.S. student in Physiology & Neuroscience at Wright State University.</p>
+    </div>
+  </div>
+</section>
+<section id="Alumni">
+  <div class="splash-header">
+    <div class="splash-block">
+      <h2>Maeve Chawk</h2>
+      <h3>Former Undergraduate</h3>
+      <p>Maeve completed an Honors thesis in the lab. She majored in Computer Information Systems at UD.</p>
     </div>
   </div>
 </section>

@@ -28,7 +28,7 @@ title: "Lab Members"
 <section id="Students">
   <div class="splash-header">
     <div class="splash-image">
-      <img src="sanjay.jpeg" class="profile-photo" alt="Sanjay Madala" />
+      <img src="sanjay.jpeg" class="profile-photo profile-photo--sanjay" alt="Sanjay Madala" />
     </div>
     <div class="splash-block">
       <h2>Sanjay Madala</h2>
@@ -37,48 +37,56 @@ title: "Lab Members"
     </div>
   </div>
 </section>
-<section id="Students">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Maeve Chawk</h2>
-      <h3>Undergraduate</h3>
-      <p>Maeve is an Honors undergraduate majoring in Computer Information Systems at UD, in the lab since Fall 2024.</p>
+<section id="Undergraduates">
+  <h2>Undergraduate Researchers</h2>
+  <div class="undergrad-grid">
+    <div class="undergrad-item">
+      <h4>Max Adolay</h4>
+      <p>Pre-Medicine, minor in Research in Biological Science</p>
     </div>
-  </div>
-</section>
-<section id="Students">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Max Adolay</h2>
-      <h3>Undergraduate</h3>
-      <p>Max is a Pre-Medicine undergraduate with a minor in Research in Biological Science at UD, in the lab since Spring 2025.</p>
+    <div class="undergrad-item">
+      <h4>Mackenzie Russell</h4>
+      <p>Biology; 2025 Dean's Summer Fellowship recipient</p>
     </div>
-  </div>
-</section>
-<section id="Students">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Mackenzie Russell</h2>
-      <h3>Undergraduate</h3>
-      <p>Mackenzie is a Biology undergraduate at UD and a 2025 Dean's Summer Fellowship recipient, in the lab since Fall 2024.</p>
+    <div class="undergrad-item">
+      <h4>Benjamin Sheldon</h4>
+      <p>Mechanical Engineering</p>
     </div>
-  </div>
-</section>
-<section id="Students">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Benjamin Sheldon</h2>
-      <h3>Undergraduate</h3>
-      <p>Benjamin is a Mechanical Engineering undergraduate at UD, in the lab since Fall 2025.</p>
+    <div class="undergrad-item">
+      <h4>Ashlynn Prater</h4>
+      <p>Biology and Neuroscience Co-Major; 2025 Dean's Summer Fellowship recipient</p>
     </div>
-  </div>
-</section>
-<section id="Students">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Ashlynn Prater</h2>
-      <h3>Undergraduate</h3>
-      <p>Ashlynn is a Biology and Neuroscience Co-Major undergraduate at UD and a 2025 Dean's Summer Fellowship recipient, in the lab since Fall 2023.</p>
+    <div class="undergrad-item">
+      <h4>Evan Sharp</h4>
+      <p>Pre-Medicine</p>
+    </div>
+    <div class="undergrad-item">
+      <h4>Jessica Mitchell</h4>
+      <p>Biology and Neuroscience Co-Major</p>
+    </div>
+    <div class="undergrad-item">
+      <h4>Kassidy Schroeder</h4>
+      <p>Biology</p>
+    </div>
+    <div class="undergrad-item">
+      <h4>Lillian Ralph</h4>
+      <p>Pre-Medicine</p>
+    </div>
+    <div class="undergrad-item">
+      <h4>Lucy Schrager</h4>
+      <p>Pre-Medicine</p>
+    </div>
+    <div class="undergrad-item">
+      <h4>Ryan Baker</h4>
+      <p>Biology</p>
+    </div>
+    <div class="undergrad-item">
+      <h4>Alexandra Radulescu</h4>
+      <p>Biology</p>
+    </div>
+    <div class="undergrad-item">
+      <h4>Aliana Rangaya</h4>
+      <p>Pre-Medicine</p>
     </div>
   </div>
 </section>

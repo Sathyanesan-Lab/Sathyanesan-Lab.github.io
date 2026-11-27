@@ -19,13 +19,41 @@
 }
 
 .splash-image img.profile-photo {
-  width: 160px;
-  height: 160px;
+  width: 260px;
+  height: 260px;
   object-fit: cover;
   border-radius: 50%;
+}
+
+.splash-image img.profile-photo--sanjay {
+  object-position: 62% 18%;
 }
 
 .splash-block {
   flex: 1 1 300px;
   min-width: 250px;
+}
+
+/* Compact grid for undergraduate roster entries */
+.undergrad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.5em 1.5em;
+  margin-bottom: 2.5em;
+}
+
+.undergrad-item {
+  padding: 0.4em 0 0.4em 0.75em;
+  border-left: 3px solid rgba(255, 255, 255, 0.15);
+}
+
+.undergrad-item h4 {
+  margin: 0 0 0.15em;
+  font-size: 1rem;
+}
+
+.undergrad-item p {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.85;
 }

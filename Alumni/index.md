@@ -15,7 +15,7 @@ title: "Lab Alumni"
     <div class="splash-block">
       <h2>Ayesha Sheikh, M.S.</h2>
       <h3>Former MS Student (Spring 2024 - Spring 2025)</h3>
-      <p>Ayesha completed her M.S. in Biology at the Sathyanesan Lab, UD. She is now at Wright State Boonshoft School of Medicine.</p>
+      <p>Ayesha completed her M.S. in Biology at the Sathyanesan Lab, UD. She is now pursuing her MD at Wright State Boonshoft School of Medicine.</p>
     </div>
   </div>
 </section>

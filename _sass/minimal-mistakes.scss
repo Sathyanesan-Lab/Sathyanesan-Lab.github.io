@@ -33,6 +33,9 @@
 /* Utility classes */
 @import "minimal-mistakes/utilities";
 
+/* Custom site-specific layout */
+@import "minimal-mistakes/custom-splash";
+
 /* Layout specific */
 @import "minimal-mistakes/page";
 @import "minimal-mistakes/archive";

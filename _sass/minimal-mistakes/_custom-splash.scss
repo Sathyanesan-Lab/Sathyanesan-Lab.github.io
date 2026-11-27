@@ -1,0 +1,31 @@
+/* Custom layout for the hand-written .splash-header profile/research blocks
+   used on the homepage, People, Research, and Alumni pages. */
+
+.splash-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.5em;
+  margin-bottom: 2.5em;
+}
+
+.splash-image {
+  flex: 0 0 auto;
+}
+
+.splash-image img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.splash-image img.profile-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.splash-block {
+  flex: 1 1 300px;
+  min-width: 250px;
+}

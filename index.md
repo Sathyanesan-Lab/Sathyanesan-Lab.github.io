@@ -12,9 +12,7 @@ header:
 <section id="reactive">
   <div class="splash-header">
     <div class="splash-image">
-      <div style="float: left; margin-right 1em;">
-        <img src="/assets/images/Picture45.svg" />
-      </div>
+      <img src="/assets/images/Picture45.svg" alt="" />
     </div>
     <div class="splash-block">
       <h2>Our Goal</h2>

@@ -4,9 +4,7 @@ title: "Lab Members"
 <section id="People">
   <div class="splash-header">
     <div class="splash-image">
-      <div style="float: left; margin-right 1em;">
-        <img src="asathyanesan-9.png"/>
-      </div>
+      <img src="asathyanesan-9.png" class="profile-photo" alt="Aaron Sathyanesan" />
     </div>
       <div class="splash-block">
           <h2>Aaron Sathyanesan, PhD</h2>
@@ -18,9 +16,7 @@ title: "Lab Members"
 <section id="Students">
   <div class="splash-header">
     <div class="splash-image">
-      <div style="float: left; margin-right 1em;">
-        <img src="abbas.png" />
-      </div>
+      <img src="abbas.png" class="profile-photo" alt="Mir Abbas Raza" />
     </div>
     <div class="splash-block">
       <h2>Mir Abbas Raza, M.Tech</h2>
@@ -32,47 +28,57 @@ title: "Lab Members"
 <section id="Students">
   <div class="splash-header">
     <div class="splash-image">
-      <div style="float: left; margin-right 1em;">
-        <img src="amoore-1.png" />
-      </div>
+      <img src="sanjay.jpeg" class="profile-photo" alt="Sanjay Madala" />
     </div>
     <div class="splash-block">
-      <h2>Amelia Moore</h2>
-      <h3>MS Student</h3>
-      <p>Amelia recently completed her B.S. in Biology at UD while also playing as a student-athlete on the UD Women's Volleyball team. She has always had a passion to pursue a career in the medical field and plans to attend medical or veterinary school. Amelia is currently pursuing an M.S. in Biology at UD and looks forward to exploring and making research discoveries in neuroscience, particularly to help patients affected by Down syndrome.&emsp;&emsp;&emsp;&emsp;
-      &emsp;
-      </p>
+      <h2>Sanjay Madala</h2>
+      <h3>PhD Student</h3>
+      <p>Sanjay is a PhD student in the lab. He finished his Masters in Computational Biology from the University of South Florida. He joined the Sathyanesan lab in the Fall of 2025. Major Anime Nerd. Loves to 3D print cool neuroscience and anime-related objects.</p>
     </div>
   </div>
 </section>
 <section id="Students">
   <div class="splash-header">
-    <div class="splash-image">
-      <div style="float: left; margin-right 1em;">
-        <img src="abbey.png" />
-      </div>
-    </div>
     <div class="splash-block">
-      <h2>Abigayle Hahn</h2>
+      <h2>Maeve Chawk</h2>
       <h3>Undergraduate</h3>
-      <p>Abbey is in her second year as a Pre-Medical major at UD. She hopes to pursue a medical career in the field of fetal medicine. She is excited to investigate different neurodevelopmental disorders and getting to play with some mice! In her free time, you can find her singing karaoke with the residents of the nursing home she works at back in Pittsburgh - the best audience is one who can't hear your terrible singing voice!&emsp;&emsp;&emsp;&emsp;
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-      &emsp;&emsp;</p>
+      <p>Maeve is an Honors undergraduate majoring in Computer Information Systems at UD, in the lab since Fall 2024.</p>
     </div>
   </div>
 </section>
 <section id="Students">
   <div class="splash-header">
-    <div class="splash-image">
-      <div style="float: left; margin-right 1em;">
-        <img src="alaina.png" />
-      </div>
-    </div>
     <div class="splash-block">
-      <h2>Alaina Sharp</h2>
+      <h2>Max Adolay</h2>
       <h3>Undergraduate</h3>
-      <p>Alaina is a third-year student at UD where she is pursuing a BS degree in Biology and a minor in Neuroscience. After graduation, she intends to work in the medical field, likely going to medical or physical therapy school. She looks forward to using her fascination with neuroscience to contribute to research involving the cerebellum.</p>
+      <p>Max is a Pre-Medicine undergraduate with a minor in Research in Biological Science at UD, in the lab since Spring 2025.</p>
+    </div>
+  </div>
+</section>
+<section id="Students">
+  <div class="splash-header">
+    <div class="splash-block">
+      <h2>Mackenzie Russell</h2>
+      <h3>Undergraduate</h3>
+      <p>Mackenzie is a Biology undergraduate at UD and a 2025 Dean's Summer Fellowship recipient, in the lab since Fall 2024.</p>
+    </div>
+  </div>
+</section>
+<section id="Students">
+  <div class="splash-header">
+    <div class="splash-block">
+      <h2>Benjamin Sheldon</h2>
+      <h3>Undergraduate</h3>
+      <p>Benjamin is a Mechanical Engineering undergraduate at UD, in the lab since Fall 2025.</p>
+    </div>
+  </div>
+</section>
+<section id="Students">
+  <div class="splash-header">
+    <div class="splash-block">
+      <h2>Ashlynn Prater</h2>
+      <h3>Undergraduate</h3>
+      <p>Ashlynn is a Biology and Neuroscience Co-Major undergraduate at UD and a 2025 Dean's Summer Fellowship recipient, in the lab since Fall 2023.</p>
     </div>
   </div>
 </section>

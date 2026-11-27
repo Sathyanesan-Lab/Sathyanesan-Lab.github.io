@@ -2,6 +2,12 @@
 
 <sup>1</sup> UD grad student; <sup>2</sup> UD undergrad; 
 
+Sanidas G, Simonti G, Ghaemmaghami J, Woyshner K, Vidva R, Bittel D, Wolff N, Triantafyllou M, Polyviou A, Byrd C, Lowe C, **Salisbury H <sup>2</sup>**, Goldstein E, **Sathyanesan A**, Koutroulis I, Stein-O’Brien G, Sidiropoulos DN, Gallo V, Kratimenos P (2026) Prematurity insults remodel cerebellar development and behaviour, *Brain*
+[Link](https://doi.org/10.1093/brain/awag363) [PDF](https://academic.oup.com/brain/advance-article-pdf/doi/10.1093/brain/awag363/72252789/awag363.pdf)
+
+**Raza MA <sup>1</sup>**, Folz A, Victorino DB, Xing Z, Chen XQ, Zuo X, Borden LK, Potier MC, Mobley W, Dierssen M, Hiratsuka M, Kazuki Y, Welshhans K, Maugham-Macan M, Tramutola A, Okun E, Reeves R, Roper RJ, Yu YE, Hérault Y, Tybulewicz VLJ, Fisher EMC, **Sathyanesan A** (2026) A researcher's guide to rodent models of Down syndrome: Recent insights and translational perspectives, *STAR Protocols*
+[Link](https://doi.org/10.1016/j.xpro.2026.104717) [PDF](https://www.cell.com/action/showPdf?pii=S2666-1667%2826%2900370-9)
+
 Shen Y, Thomas J, Chen X, Zelidon J, Najeeb M, **Hahn A <sup>2</sup>**, Zhang P, **Sathyanesan A**, Gu B (2025) Behavior decoding delineates seizure microfeatures and associated sudden death risks in mice, *Annals of Neurology*
 [Link](http://doi.org/10.1002/ana.78032) [PDF](https://onlinelibrary.wiley.com/share/5EAXE6CD4S783TV5JHNU?target=10.1002/ana.78032)
 
@@ -26,6 +32,9 @@ Vacher CM, O’Reilly JJ, Salzbank J, Lacaille H, Bakalar D, Sebaoui-Illoul S, L
 <h2>Preprints</h2>
 
 <sup>1</sup> UD grad student; <sup>2</sup> UD undergrad; 
+
+**Raza MA <sup>1</sup>, Downing R <sup>2</sup>, Beer O <sup>2</sup>, LaBelle M <sup>2</sup>, Madala S <sup>1</sup>, Schroeder K <sup>2</sup>**, Kidambi KB, **Sathyanesan A** (2026) An integrated stereotaxic injection architecture for mouse intracranial surgeries with AI-driven domain expertise, *bioR*<i>&chi;</i>*iv*
+[Link](https://doi.org/10.64898/2026.09.21.753371) [PDF](https://www.biorxiv.org/content/early/2026/09/28/2026.09.21.753371.full.pdf)
 
 Sanidas G, Simonti G, Ghaemmaghami J, Woyshner K, Wolff N, Byrd C, Triantafyllou M, Lowe C, **Salisbury H <sup>2</sup>**, Goldstein E, **Sathyanesan A**, Vidva R, Koutroulis I, Stein-O’Brien G, Sidiropoulos DN, Gallo V, Kratimenos P (2025) Prematurity Reprograms Cerebellar Development and Long-Term Behavior, *bioR*<i>&chi;</i>*iv*
 [Link](https://doi.org/10.1101/2025.07.22.664624) [PDF](https://www.biorxiv.org/content/10.1101/2025.07.22.664624v1.full.pdf)

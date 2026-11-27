@@ -4,7 +4,7 @@ title: "Lab Members"
 <section id="People">
   <div class="splash-header">
     <div class="splash-image">
-      <img src="asathyanesan-9.png" class="profile-photo" alt="Aaron Sathyanesan" />
+      <img src="asathyanesan-new.jpg" class="profile-photo" alt="Aaron Sathyanesan" />
     </div>
       <div class="splash-block">
           <h2>Aaron Sathyanesan, PhD</h2>
@@ -16,7 +16,7 @@ title: "Lab Members"
 <section id="Students">
   <div class="splash-header">
     <div class="splash-image">
-      <img src="abbas.png" class="profile-photo" alt="Mir Abbas Raza" />
+      <img src="abbas-2.jpg" class="profile-photo" alt="Mir Abbas Raza" />
     </div>
     <div class="splash-block">
       <h2>Mir Abbas Raza, M.Tech</h2>
@@ -31,9 +31,9 @@ title: "Lab Members"
       <img src="sanjay.jpeg" class="profile-photo profile-photo--sanjay" alt="Sanjay Madala" />
     </div>
     <div class="splash-block">
-      <h2>Sanjay Madala</h2>
+      <h2>Sanjay Madala, M.S.</h2>
       <h3>PhD Student</h3>
-      <p>Sanjay is a PhD student in the lab. He finished his Masters in Computational Biology from the University of South Florida. He joined the Sathyanesan lab in the Fall of 2025. Major Anime Nerd. Loves to 3D print cool neuroscience and anime-related objects.</p>
+      <p>Sanjay finished his Masters in Computational Biology from the University of South Florida. He joined the Sathyanesan lab as a PhD student in the Fall of 2025. He is a major Anime Nerd. He also loves to 3D print cool neuroscience and anime-related objects.</p>
     </div>
   </div>
 </section>

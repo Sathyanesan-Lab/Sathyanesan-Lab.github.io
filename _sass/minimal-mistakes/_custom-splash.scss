@@ -15,6 +15,14 @@
   text-align: center;
 }
 
+/* On narrow screens the image is alone on its line; stretch it full-width so
+   text-align: center actually centers the fixed-size circular photo. */
+@media (max-width: $small) {
+  .splash-image {
+    flex: 1 1 100%;
+  }
+}
+
 .splash-image img {
   max-width: 100%;
   border-radius: 8px;
@@ -58,4 +66,31 @@
   margin: 0;
   font-size: 0.85rem;
   opacity: 0.85;
+}
+
+/* Card grid for software/hardware tools developed by the lab */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5em;
+  margin-bottom: 2.5em;
+}
+
+.tools-item {
+  padding: 1em;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+}
+
+.tools-item h3 {
+  margin-top: 0;
+}
+
+.tools-item .tools-badges {
+  margin-top: 0.75em;
+}
+
+.tools-item .tools-badges img {
+  margin-right: 0.4em;
+  margin-bottom: 0.4em;
 }

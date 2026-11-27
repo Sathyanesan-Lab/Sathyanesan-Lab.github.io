@@ -8,5 +8,7 @@ main:
     url: /Alumni/
   - title: "Publications"
     url: /Publications/
+  - title: "Tools"
+    url: /Tools/
   - title: "Join"
     url: /Join/

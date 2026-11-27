@@ -5,9 +5,6 @@
 Sanidas G, Simonti G, Ghaemmaghami J, Woyshner K, Vidva R, Bittel D, Wolff N, Triantafyllou M, Polyviou A, Byrd C, Lowe C, **Salisbury H <sup>2</sup>**, Goldstein E, **Sathyanesan A**, Koutroulis I, Stein-O’Brien G, Sidiropoulos DN, Gallo V, Kratimenos P (2026) Prematurity insults remodel cerebellar development and behaviour, *Brain*
 [Link](https://doi.org/10.1093/brain/awag363) [PDF](https://academic.oup.com/brain/advance-article-pdf/doi/10.1093/brain/awag363/72252789/awag363.pdf)
 
-**Raza MA <sup>1</sup>**, Folz A, Victorino DB, Xing Z, Chen XQ, Zuo X, Borden LK, Potier MC, Mobley W, Dierssen M, Hiratsuka M, Kazuki Y, Welshhans K, Maugham-Macan M, Tramutola A, Okun E, Reeves R, Roper RJ, Yu YE, Hérault Y, Tybulewicz VLJ, Fisher EMC, **Sathyanesan A** (2026) A researcher's guide to rodent models of Down syndrome: Recent insights and translational perspectives, *STAR Protocols*
-[Link](https://doi.org/10.1016/j.xpro.2026.104717) [PDF](https://www.cell.com/action/showPdf?pii=S2666-1667%2826%2900370-9)
-
 Shen Y, Thomas J, Chen X, Zelidon J, Najeeb M, **Hahn A <sup>2</sup>**, Zhang P, **Sathyanesan A**, Gu B (2025) Behavior decoding delineates seizure microfeatures and associated sudden death risks in mice, *Annals of Neurology*
 [Link](http://doi.org/10.1002/ana.78032) [PDF](https://onlinelibrary.wiley.com/share/5EAXE6CD4S783TV5JHNU?target=10.1002/ana.78032)
 
@@ -46,6 +43,9 @@ Vidva R, **Raza MA <sup>1</sup>, Prabhkaran J <sup>2</sup>, Sheikh A <sup>1</sup
 [Link](https://doi.org/10.1101/2024.08.10.607395) [PDF](https://www.biorxiv.org/content/10.1101/2024.08.10.607395v1.full.pdf)
 
 <h2>Peer-reviewed review papers and editorials</h2>
+
+**Raza MA <sup>1</sup>**, Folz A, Victorino DB, Xing Z, Chen XQ, Zuo X, Borden LK, Potier MC, Mobley W, Dierssen M, Hiratsuka M, Kazuki Y, Welshhans K, Maugham-Macan M, Tramutola A, Okun E, Reeves R, Roper RJ, Yu YE, Hérault Y, Tybulewicz VLJ, Fisher EMC, **Sathyanesan A** (2026) A researcher's guide to rodent models of Down syndrome: Recent insights and translational perspectives, *STAR Protocols*
+[Link](https://doi.org/10.1016/j.xpro.2026.104717) [PDF](https://www.cell.com/action/showPdf?pii=S2666-1667%2826%2900370-9)
 
 Tractenberg SG, Reinhard SM, **Sathyanesan A**\* (2024) Neurodevelopment: parental influences, in utero exposures, and genetics (Editorial), *Frontiers in Neuroscience* (\*Corresponding author)
 [Link](https://doi.org/10.3389/fnins.2023.1331453) [PDF](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1331453/pdf)

@@ -42,7 +42,7 @@ title: "Lab Members"
   <div class="undergrad-grid">
     <div class="undergrad-item">
       <h4>Max Adolay</h4>
-      <p>Pre-Medicine, minor in Research in Biological Science</p>
+      <p>Pre-Medicine, minor in Research in Biological Science; pursuing Honors thesis; Honors Thesis Fellowship 2026</p>
     </div>
     <div class="undergrad-item">
       <h4>Mackenzie Russell</h4>
@@ -50,7 +50,7 @@ title: "Lab Members"
     </div>
     <div class="undergrad-item">
       <h4>Benjamin Sheldon</h4>
-      <p>Mechanical Engineering</p>
+      <p>Mechanical Engineering; Honors thesis; NAE Grand Challenges Scholar</p>
     </div>
     <div class="undergrad-item">
       <h4>Ashlynn Prater</h4>
@@ -58,7 +58,7 @@ title: "Lab Members"
     </div>
     <div class="undergrad-item">
       <h4>Evan Sharp</h4>
-      <p>Pre-Medicine</p>
+      <p>Pre-Medicine; Undergraduate Neuroscience Summer Fellowship 2026</p>
     </div>
     <div class="undergrad-item">
       <h4>Jessica Mitchell</h4>
@@ -66,7 +66,7 @@ title: "Lab Members"
     </div>
     <div class="undergrad-item">
       <h4>Kassidy Schroeder</h4>
-      <p>Biology</p>
+      <p>Biology; Berry Summer Thesis Institute Fellowship 2026</p>
     </div>
     <div class="undergrad-item">
       <h4>Lillian Ralph</h4>
@@ -74,7 +74,7 @@ title: "Lab Members"
     </div>
     <div class="undergrad-item">
       <h4>Lucy Schrager</h4>
-      <p>Pre-Medicine</p>
+      <p>Pre-Medicine; Biology Department Summer Research Award 2025</p>
     </div>
     <div class="undergrad-item">
       <h4>Ryan Baker</h4>

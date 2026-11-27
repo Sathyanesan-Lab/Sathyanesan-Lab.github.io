@@ -40,5 +40,14 @@ title: "Software & Hardware"
         <a href="https://doi.org/10.1016/j.csbj.2025.01.025" target="_blank"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.csbj.2025.01.025-blue" alt="Published paper DOI" /></a>
       </div>
     </div>
+    <div class="tools-item">
+      <h3>DS Preclinical Therapeutics Explorer</h3>
+      <p>A curated, searchable database of preclinical drug interventions tested in Down syndrome animal models &mdash; 232 experimental conditions across 38 compounds, built in support of the Trisomy 21 Research Society (T21RS).</p>
+      <div class="tools-badges">
+        <a href="https://github.com/madalas9/ds-preclinical-therapeutics-explorer" target="_blank"><img src="https://img.shields.io/badge/GitHub-ds--preclinical--therapeutics--explorer-181717?logo=github&logoColor=white" alt="GitHub repository" /></a>
+        <a href="https://doi.org/10.5281/zenodo.20848332" target="_blank"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20848332-blue" alt="Zenodo DOI" /></a>
+        <a href="https://ds-preclinical-therapeutics-explore.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live-Demo-green" alt="Live demo" /></a>
+      </div>
+    </div>
   </div>
 </section>

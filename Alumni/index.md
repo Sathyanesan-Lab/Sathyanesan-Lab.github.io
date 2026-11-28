@@ -2,29 +2,18 @@
 title: "Lab Alumni"
 ---
 <section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Amelia Moore, M.Sc.</h2>
-      <h3>Former MS Student (Fall 2022 - Spring 2024)</h3>
-      <p>Amelia completed her M.S. in Biology at the Sathyanesan Lab, UD. She is now a professional volleyball player in France.</p>
+  <div class="undergrad-grid">
+    <div class="undergrad-item">
+      <h4>Amelia Moore, M.Sc.</h4>
+      <p>Former MS Student (Fall 2022 - Spring 2024); now a professional volleyball player in France.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Ayesha Sheikh, M.S.</h2>
-      <h3>Former MS Student (Spring 2024 - Spring 2025)</h3>
-      <p>Ayesha completed her M.S. in Biology at the Sathyanesan Lab, UD. She is now pursuing her MD at Wright State Boonshoft School of Medicine.</p>
+    <div class="undergrad-item">
+      <h4>Ayesha Sheikh, M.S.</h4>
+      <p>Former MS Student (Spring 2024 - Spring 2025); now pursuing her MD at Wright State Boonshoft School of Medicine.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Henry Salisbury</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Henry completed an Honors thesis in the lab. He is now an M.S. student in Physiology & Neuroscience at Wright State University.</p>
+    <div class="undergrad-item">
+      <h4>Henry Salisbury</h4>
+      <p>Former Undergraduate; now an M.S. student in Physiology & Neuroscience at Wright State University.</p>
     </div>
   </div>
 </section>

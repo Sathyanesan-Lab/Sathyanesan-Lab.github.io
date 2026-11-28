@@ -18,74 +18,38 @@ title: "Lab Alumni"
   </div>
 </section>
 <section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Maeve Chawk</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Maeve completed an Honors thesis in the lab. She majored in Computer Information Systems at UD.</p>
+  <div class="undergrad-grid">
+    <div class="undergrad-item">
+      <h4>Maeve Chawk</h4>
+      <p>Former Undergraduate; completed an Honors thesis in the lab. She majored in Computer Information Systems at UD.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Abigayle Hahn</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Abbey was a Pre-Medicine undergraduate in the lab.</p>
+    <div class="undergrad-item">
+      <h4>Abigayle Hahn</h4>
+      <p>Former Undergraduate; was a Pre-Medicine undergraduate in the lab.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Alaina Sharp</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Alaina is now a medical student at the Heritage College of Osteopathic Medicine, Ohio University.</p>
+    <div class="undergrad-item">
+      <h4>Alaina Sharp</h4>
+      <p>Former Undergraduate; now a medical student at the Heritage College of Osteopathic Medicine, Ohio University.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Reilly Downing</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Reilly is now a Master's student in Electrical and Computer Engineering at the University of Dayton.</p>
+    <div class="undergrad-item">
+      <h4>Reilly Downing</h4>
+      <p>Former Undergraduate; now a Master's student in Electrical and Computer Engineering at the University of Dayton.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Andrew Ganninger</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Andrew is now a medical student at the St. Louis University School of Medicine.</p>
+    <div class="undergrad-item">
+      <h4>Andrew Ganninger</h4>
+      <p>Former Undergraduate; now a medical student at the St. Louis University School of Medicine.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Christopher Fleisher</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Christopher is now a medical student at the University of Kentucky College of Medicine.</p>
+    <div class="undergrad-item">
+      <h4>Christopher Fleisher</h4>
+      <p>Former Undergraduate; now a medical student at the University of Kentucky College of Medicine.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Oluwayemisi Tayo-Ayorinde</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Oluwayemisi is now a medical student at the Boonshoft School of Medicine, Wright State University.</p>
+    <div class="undergrad-item">
+      <h4>Oluwayemisi Tayo-Ayorinde</h4>
+      <p>Former Undergraduate; now a medical student at the Boonshoft School of Medicine, Wright State University.</p>
     </div>
-  </div>
-</section>
-<section id="Alumni">
-  <div class="splash-header">
-    <div class="splash-block">
-      <h2>Samantha Bailey</h2>
-      <h3>Former Undergraduate</h3>
-      <p>Samantha is now a medical student at the University of Kentucky College of Medicine.</p>
+    <div class="undergrad-item">
+      <h4>Samantha Bailey</h4>
+      <p>Former Undergraduate; now a medical student at the University of Kentucky College of Medicine.</p>
     </div>
   </div>
 </section>
